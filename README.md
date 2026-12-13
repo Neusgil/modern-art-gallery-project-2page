@@ -6,7 +6,7 @@ The project follows a mobile-first approach and includes dedicated layouts for m
 
 ## Live Website
 
-🌐 **[View Modern Art Gallery](https://neusgil.github.io/project-modern-art-gallery/)**
+🌐 **[View Modern Art Gallery](https://neusgil.github.io/modern-art-gallery-project-2page/)**
 
 Explore the live website to test the responsive layouts, navigation between pages and interactive hover states.
 
